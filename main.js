@@ -32,6 +32,9 @@ function afficherJeux() {
 `;
     });
 
+    compteur.textContent = "Nombre de jeux : " + shop.nombreJeux();
+
+
     
 
 }
