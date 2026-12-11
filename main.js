@@ -47,3 +47,11 @@ function afficherJeux() {
     })
 
 }
+
+afficherJeux();
+
+
+const formJeu = document.querySelector("#formulaire");
+const champTitre = document.querySelector("#titre");
+const champPrix = document.querySelector("#prix");
+const champCategorie = document.querySelector("#categorie");
