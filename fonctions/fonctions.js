@@ -2,7 +2,7 @@
 
 export function calculerReduction(prix) {
     if (prix > 60) {
-        const nouveauPrix = prix / 100 * 0.10;
+        const nouveauPrix = prix * 0.90;
         return Math.round(nouveauPrix * 100) /100;
     } else {
         return prix

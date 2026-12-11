@@ -35,7 +35,7 @@ function afficherJeux() {
         listjeux.innerHTML += `
         <div class="list-jeux">
         <h2>${jeu.nom}</h2>
-        <p>Prix : ${jeu.prix}€ → ${calculerReduction(jeu.prix)}€</p>
+        <p>Prix : ${jeu.prix}€</p>
         <p>Categorie : ${jeu.categorie}</p>
         <p>${verifierPrix(jeu.prix)}</p>
         <button class="suppr">Supprimer</button>
@@ -48,7 +48,7 @@ function afficherJeux() {
 
     // bouton suppr
 
-    const boutonSuppr = document.querySelectorAll("suppr");
+    const boutonSuppr = document.querySelectorAll(".suppr");
 
     boutonSuppr.forEach((bouton, position) => {
         bouton.addEventListener("click",() => {
@@ -71,7 +71,19 @@ const champCategorie = document.querySelector("#categorie");
 
 // submit 
 formJeu.addEventListener("submit", (event) => {
-    event.preventDefault
+    event.preventDefault();
+
+    const nom = champNom.value;
+    const prix = champPrix.value;
+    const categorie = champCategorie.value;
+
+    if (champNom.value === "" || champPrix.value === "" || champCategorie.value === ""){
+        return;
+    }
+
+    const nouveauJeu = new jeux(nom, prix, categorie);
+    shop.ajouterJeu(nouveauJeu);
+    afficherJeux();
 })
 
 

@@ -1,8 +1,8 @@
 
 
 export const tabjeux = [
-    {nom: "GTA VI", Prix: 80, Categorie: "Action"},
-    {nom: "Minecraft", Prix: 25, Categorie: "Survie"},
-    {nom: "EA FC 27", Prix: 70, Categorie: "Sport"},
-    {nom: "Eldenring", Prix: 60, Categorie: "RPG"},
+    {nom: "GTA VI", prix: 80, categorie: "Action"},
+    {nom: "Minecraft", prix: 25, categorie: "Survie"},
+    {nom: "EA FC 27", prix: 70, categorie: "Sport"},
+    {nom: "Eldenring", prix: 60, categorie: "RPG"},
 ];
