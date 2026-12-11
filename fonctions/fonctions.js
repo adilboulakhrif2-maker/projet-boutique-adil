@@ -17,3 +17,5 @@ function verifierPrix(prix) {
         return "Prix correct"
     }
 }
+
+
