@@ -13,20 +13,7 @@ const shop = new Boutique();
 
 // DOM
 
-const listfilm = document.getElementById("liste-jeux");
+const listjeux = document.getElementById("liste-jeux");
+const compteur = document.querySelector("#compteur");
 
 
-function afficherJeux() {
-    listjeux.innerHTML = "";
-
-    shop.afficherJeux().forEach((jeu) => {
-        listjeux.innerHTML += `
-        <div class="listjeux"> `
-    })
-
-}
-
-
-tabjeux.forEach((fiche) => {
-    shop.
-})
