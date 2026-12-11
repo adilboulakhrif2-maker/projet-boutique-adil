@@ -1,16 +1,24 @@
 import "./classes/jeu.js";
 import {Boutique} from "./classes/boutique.js";
-import "./fonctions/fonctions.js";
+import { calculerReduction } from  "./fonctions/fonctions.js";
+import { verifierPrix } from "./fonctions/fonctions.js";
 import { tabjeux } from "./data/jeux.js";
+import { jeux } from "./classes/jeu.js";
 
 
 tabjeux.forEach((jeu) => {
     console.log(jeu.nom);
 })
 
-
-
 const shop = new Boutique();
+
+tabjeux.forEach((fiche) => {
+  const jeu = new jeux (fiche.nom, fiche.prix, fiche.categorie);
+  shop.ajouterJeu(jeu);
+})
+
+
+
 
 
 // DOM
@@ -53,7 +61,14 @@ function afficherJeux() {
 afficherJeux();
 
 
+// Formulaire
+
 const formJeu = document.querySelector("#formulaire");
 const champNom = document.querySelector("#nom");
 const champPrix = document.querySelector("#prix");
 const champCategorie = document.querySelector("#categorie");
+
+// submit 
+formJeu.addEventListener("submit", (event) => {
+    event.preventDefault
+})
