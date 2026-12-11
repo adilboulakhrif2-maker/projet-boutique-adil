@@ -1,3 +1,5 @@
 import "./jeux.js"
 
-console.log(tabjeux);
+tabjeux.foreach((jeu) => {
+    console.log(jeu.nom); 
+})
