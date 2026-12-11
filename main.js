@@ -10,12 +10,13 @@ tabjeux.forEach((jeu) => {
     console.log(jeu.nom);
 })
 
+
 const shop = new Boutique();
 
 tabjeux.forEach((fiche) => {
   const jeu = new jeux (fiche.nom, fiche.prix, fiche.categorie);
   shop.ajouterJeu(jeu);
-})
+});
 
 
 
@@ -35,7 +36,7 @@ function afficherJeux() {
         <div class="list-jeux">
         <h2>${jeu.nom}</h2>
         <p>Prix : ${jeu.prix}€ → ${calculerReduction(jeu.prix)}€</p>
-        <p>Genre : ${jeu.categorie}</p>
+        <p>Categorie : ${jeu.categorie}</p>
         <p>${verifierPrix(jeu.prix)}</p>
         <button class="suppr">Supprimer</button>
     </div>
@@ -71,4 +72,29 @@ const champCategorie = document.querySelector("#categorie");
 // submit 
 formJeu.addEventListener("submit", (event) => {
     event.preventDefault
+})
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+const boutonCher = document.querySelector("#btn-cher");
+
+boutonCher.addEventListener("click", () => {
+    const cartes = document.querySelectorAll("#list-jeux");
+
+    cartes.forEach((carte, position) => {
+        if (shop.afficherJeux()[position].prix > 60) {
+            carte.classlist.add("jeux-cher");
+        }
+    })
 })
