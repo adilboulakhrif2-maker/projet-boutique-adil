@@ -6,4 +6,8 @@ export class jeu {
         this.prix = prix;
         this.categorie = categorie;
     }
+
+    afficher() {
+        return (this.nom + " - " + this.prix + "€ -" + this.categorie);
+    }
 }
