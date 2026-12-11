@@ -1,3 +1,146 @@
-.jeu-cher {
-    border-color: orange;
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #14141f;
+    color: #f2f2f2;
+    margin: 0;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background-color: #1f1f2e;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 3px solid #f5c518;
+}
+
+h1 {
+    margin: 0;
+    color: #f5c518;
+    font-size: 36px;
+}
+
+.sous-titre {
+    margin: 8px 0 0;
+    color: #a0a0b8;
+}
+
+.bloc {
+    background-color: #1f1f2e;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.bloc h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+#formulaire {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: flex-end;
+}
+
+.champ {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label {
+    font-size: 13px;
+    color: #a0a0b8;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 1px solid #3a3a52;
+    border-radius: 6px;
+    background-color: #14141f;
+    color: #f2f2f2;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    border-color: #f5c518;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #f5c518;
+    color: #14141f;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffd84d;
+}
+
+.outils {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#compteur {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#liste-jeux {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.list-jeux {
+    background-color: #1f1f2e;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    padding: 18px;
+    width: 220px;
+}
+
+.list-jeux h2 {
+    margin: 0 0 10px;
+    color: #f5c518;
+    font-size: 20px;
+}
+
+.list-jeux p {
+    margin: 6px 0;
+}
+
+.suppr {
+    margin-top: 12px;
+    background-color: #e04848;
+    color: white;
+}
+
+.suppr:hover {
+    background-color: #f06a6a;
+}
+.jeux-cher {
+    border: solid 5px yellow;
 }

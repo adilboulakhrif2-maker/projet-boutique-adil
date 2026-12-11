@@ -84,29 +84,18 @@ formJeu.addEventListener("submit", (event) => {
     const nouveauJeu = new jeux(nom, prix, categorie);
     shop.ajouterJeu(nouveauJeu);
     afficherJeux();
-})
-
-
-
-
-
-
-
-
-
-
-
+});
 
 
 
 const boutonCher = document.querySelector("#btn-cher");
 
 boutonCher.addEventListener("click", () => {
-    const cartes = document.querySelectorAll("#list-jeux");
+    const cartes = document.querySelectorAll("#liste-jeux");
 
     cartes.forEach((carte, position) => {
         if (shop.afficherJeux()[position].prix > 60) {
             carte.classlist.add("jeux-cher");
         }
-    })
-})
+    });
+});
