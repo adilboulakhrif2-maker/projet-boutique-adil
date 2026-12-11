@@ -17,3 +17,21 @@ const listjeux = document.getElementById("liste-jeux");
 const compteur = document.querySelector("#compteur");
 
 
+function afficherJeux() {
+    listjeux.innerHTML = "";
+
+    shop.afficherJeux().forEach((jeu) => {
+        listjeux.innerHTML += `
+        <div class="list-jeux">
+        <h2>${jeu.nom}</h2>
+        <p>Prix : ${jeu.prix}€ → ${calculerReduction(jeu.prix)}€</p>
+        <p>Genre : ${jeu.categorie}</p>
+        <p>${verifierPrix(jeu.prix)}</p>
+        <button class="suppr">Supprimer</button>
+    </div>
+`;
+    });
+
+    
+
+}
