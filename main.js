@@ -35,6 +35,15 @@ function afficherJeux() {
     compteur.textContent = "Nombre de jeux : " + shop.nombreJeux();
 
 
-    
+    // bouton suppr
+
+    const boutonSuppr = document.querySelectorAll("suppr");
+
+    boutonSuppr.forEach((bouton, position) => {
+        bouton.addEventListener("click",() => {
+            shop.supprimerJeu(position);
+            afficherJeux();
+        })
+    })
 
 }
