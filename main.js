@@ -1,11 +1,13 @@
-import "./jeux.js";
-import {Boutique} from "./boutique.js";
-import "./fonctions.js";
-import { tabjeux } from "./data/jeux";
+import "./classes/jeu.js";
+import {Boutique} from "./classes/boutique.js";
+import "./fonctions/fonctions.js";
+import { tabjeux } from "./data/jeux.js";
 
-tabjeux.foreach((jeu) => {
-    console.log(jeu.nom); 
-});
+
+tabjeux.forEach((jeu) => {
+    console.log(jeu.nom);
+})
+
 
 
 const shop = new Boutique();
